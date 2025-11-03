@@ -1,0 +1,7 @@
+{
+  "name": "Bizarro Camera Filters",
+  "description": "An AI-powered camera filter application that transforms images in unexpected ways, starting with turning dogs into anthropomorphic characters.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}

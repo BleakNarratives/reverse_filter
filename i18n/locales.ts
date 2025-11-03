@@ -1,0 +1,58 @@
+import { Language } from '../types';
+
+export const locales: Record<Language, Record<string, string>> = {
+  en: {
+    'settings.title': 'Settings',
+    'settings.language': 'Language',
+    'app.title': 'Gemini Vision Filter',
+    'app.start_camera': 'Start Camera',
+    'app.stop_camera': 'Stop Camera',
+    'app.take_picture': 'Take Picture',
+    'app.retake_picture': 'Retake',
+    'app.apply_filter': 'Apply Filter',
+    'app.processing': 'Processing...',
+    'app.error': 'An error occurred. Please try again.',
+    'filter.anthro_dog': 'Anthro Dog',
+    'filter.oil_painting': 'Oil Painting',
+    'filter.opposite_beauty': 'Opposite Beauty',
+    'chat.title': 'Chat with Gemini',
+    'chat.input_placeholder': 'Ask me anything about the image...',
+    'chat.send': 'Send'
+  },
+  es: {
+    'settings.title': 'Configuración',
+    'settings.language': 'Idioma',
+    'app.title': 'Filtro de Visión Gemini',
+    'app.start_camera': 'Iniciar Cámara',
+    'app.stop_camera': 'Detener Cámara',
+    'app.take_picture': 'Tomar Foto',
+    'app.retake_picture': 'Retomar',
+    'app.apply_filter': 'Aplicar Filtro',
+    'app.processing': 'Procesando...',
+    'app.error': 'Ocurrió un error. Por favor, inténtelo de nuevo.',
+    'filter.anthro_dog': 'Perro Antropo',
+    'filter.oil_painting': 'Pintura al Óleo',
+    'filter.opposite_beauty': 'Belleza Opuesta',
+    'chat.title': 'Chatea con Gemini',
+    'chat.input_placeholder': 'Pregúntame cualquier cosa sobre la imagen...',
+    'chat.send': 'Enviar'
+  },
+  fr: {
+    'settings.title': 'Paramètres',
+    'settings.language': 'Langue',
+    'app.title': 'Filtre de Vision Gemini',
+    'app.start_camera': 'Démarrer la Caméra',
+    'app.stop_camera': 'Arrêter la Caméra',
+    'app.take_picture': 'Prendre une Photo',
+    'app.retake_picture': 'Reprendre',
+    'app.apply_filter': 'Appliquer le Filtre',
+    'app.processing': 'Traitement...',
+    'app.error': 'Une erreur est survenue. Veuillez réessayer.',
+    'filter.anthro_dog': 'Chien Anthropo',
+    'filter.oil_painting': 'Peinture à l\'Huile',
+    'filter.opposite_beauty': 'Beauté Opposée',
+    'chat.title': 'Discutez avec Gemini',
+    'chat.input_placeholder': 'Posez-moi des questions sur l\'image...',
+    'chat.send': 'Envoyer'
+  },
+};
